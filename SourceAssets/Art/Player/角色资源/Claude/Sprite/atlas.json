@@ -1,0 +1,47 @@
+{
+  "character": "Claude",
+  "file": "Claude_atlas.png",
+  "size": [
+    128,
+    128
+  ],
+  "pivotFromBottomLeft": [
+    64,
+    10
+  ],
+  "facing": "left",
+  "clips": {
+    "idle": {
+      "rowFromTop": 0,
+      "fps": 4,
+      "loop": true,
+      "frames": 4
+    },
+    "run": {
+      "rowFromTop": 1,
+      "fps": 10,
+      "loop": true,
+      "frames": 4
+    },
+    "run_fire": {
+      "rowFromTop": 2,
+      "fps": 10,
+      "loop": true,
+      "frames": 4
+    },
+    "stand_fire": {
+      "rowFromTop": 3,
+      "fps": 12,
+      "loop": true,
+      "frames": 4
+    },
+    "throw": {
+      "rowFromTop": 4,
+      "fps": 9,
+      "loop": false,
+      "frames": 4,
+      "projectileIncluded": false,
+      "notes": "Character body only; create projectile separately in gameplay code."
+    }
+  }
+}

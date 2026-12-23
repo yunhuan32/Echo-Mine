@@ -1,0 +1,146 @@
+{
+  "characters": [
+    {
+      "id": 0,
+      "key": "Claude",
+      "displayName": "Claude",
+      "card": "Cards/Claude",
+      "portrait": "Portraits/Claude",
+      "animations": {
+        "idle": "Animations/Claude/idle",
+        "run": "Animations/Claude/run",
+        "run_fire": "Animations/Claude/run_fire",
+        "stand_fire": "Animations/Claude/stand_fire",
+        "throw": "Animations/Claude/throw"
+      }
+    },
+    {
+      "id": 1,
+      "key": "DeepSeek",
+      "displayName": "DeepSeek",
+      "card": "Cards/DeepSeek",
+      "portrait": "Portraits/DeepSeek",
+      "animations": {
+        "idle": "Animations/DeepSeek/idle",
+        "run": "Animations/DeepSeek/run",
+        "run_fire": "Animations/DeepSeek/run_fire",
+        "stand_fire": "Animations/DeepSeek/stand_fire",
+        "throw": "Animations/DeepSeek/throw"
+      }
+    },
+    {
+      "id": 2,
+      "key": "GLM",
+      "displayName": "GLM",
+      "card": "Cards/GLM",
+      "portrait": "Portraits/GLM",
+      "animations": {
+        "idle": "Animations/GLM/idle",
+        "run": "Animations/GLM/run",
+        "run_fire": "Animations/GLM/run_fire",
+        "stand_fire": "Animations/GLM/stand_fire",
+        "throw": "Animations/GLM/throw"
+      }
+    },
+    {
+      "id": 3,
+      "key": "GPT",
+      "displayName": "GPT",
+      "card": "Cards/GPT",
+      "portrait": "Portraits/GPT",
+      "animations": {
+        "idle": "Animations/GPT/idle",
+        "run": "Animations/GPT/run",
+        "run_fire": "Animations/GPT/run_fire",
+        "stand_fire": "Animations/GPT/stand_fire",
+        "throw": "Animations/GPT/throw"
+      }
+    },
+    {
+      "id": 4,
+      "key": "Grok",
+      "displayName": "Grok",
+      "card": "Cards/Grok",
+      "portrait": "Portraits/Grok",
+      "animations": {
+        "idle": "Animations/Grok/idle",
+        "run": "Animations/Grok/run",
+        "run_fire": "Animations/Grok/run_fire",
+        "stand_fire": "Animations/Grok/stand_fire",
+        "throw": "Animations/Grok/throw"
+      }
+    },
+    {
+      "id": 5,
+      "key": "Kimi",
+      "displayName": "Kimi",
+      "card": "Cards/Kimi",
+      "portrait": "Portraits/Kimi",
+      "animations": {
+        "idle": "Animations/Kimi/idle",
+        "run": "Animations/Kimi/run",
+        "run_fire": "Animations/Kimi/run_fire",
+        "stand_fire": "Animations/Kimi/stand_fire",
+        "throw": "Animations/Kimi/throw"
+      }
+    },
+    {
+      "id": 6,
+      "key": "Qwen",
+      "displayName": "Qwen",
+      "card": "Cards/Qwen",
+      "portrait": "Portraits/Qwen",
+      "animations": {
+        "idle": "Animations/Qwen/idle",
+        "run": "Animations/Qwen/run",
+        "run_fire": "Animations/Qwen/run_fire",
+        "stand_fire": "Animations/Qwen/stand_fire",
+        "throw": "Animations/Qwen/throw"
+      }
+    },
+    {
+      "id": 7,
+      "key": "Seedance",
+      "displayName": "Seedance",
+      "card": "Cards/Seedance",
+      "portrait": "Portraits/Seedance",
+      "animations": {
+        "idle": "Animations/Seedance/idle",
+        "run": "Animations/Seedance/run",
+        "run_fire": "Animations/Seedance/run_fire",
+        "stand_fire": "Animations/Seedance/stand_fire",
+        "throw": "Animations/Seedance/throw"
+      }
+    },
+    {
+      "id": 8,
+      "key": "哈基米",
+      "displayName": "哈基米",
+      "card": "Cards/哈基米",
+      "portrait": "Portraits/哈基米",
+      "animations": {
+        "idle": "Animations/哈基米/idle",
+        "run": "Animations/哈基米/run",
+        "run_fire": "Animations/哈基米/run_fire",
+        "stand_fire": "Animations/哈基米/stand_fire",
+        "throw": "Animations/哈基米/throw"
+      }
+    }
+  ],
+  "animationFps": {
+    "idle": 4,
+    "run": 10,
+    "run_fire": 10,
+    "stand_fire": 12,
+    "throw": 9
+  },
+  "spriteFrameSize": [
+    128,
+    128
+  ],
+  "animationStripSize": [
+    512,
+    128
+  ],
+  "notes": "Original generated assets preserved under Art/. Runtime copy for Echo Mine. Qwen card remains caller-approved source; Seedance card is the approved Type 95 final."
+}
